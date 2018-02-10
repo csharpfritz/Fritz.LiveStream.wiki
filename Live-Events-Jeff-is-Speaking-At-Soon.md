@@ -1,6 +1,6 @@
 These are the upcoming events that I will be speaking at:
 
-* Philly.NET User Group - January 24 - .NET Updates for 2018
+* [Philly.NET User Group - January 24 - .NET Updates for 2018](https://youtu.be/n-Doy0EIkUM?t=1h12m28s)
 * Microsoft Ready Seattle - January 29 - Feb 2
 * Microsoft MVP Summit - March 5 - March 9
 * [DevIntersection Orlando](https://devintersection.com) - March 25 - March 29
