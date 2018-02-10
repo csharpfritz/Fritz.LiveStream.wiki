@@ -6,6 +6,10 @@ These are the upcoming events that I will be speaking at:
 * [DevIntersection Orlando](https://devintersection.com) - March 25 - March 29
   * .NET Framework Tips and Tricks
   * Visual Studio Web Tools
-* Microsoft Build - NDA
-* Microsoft Ready Las Vegas - July ??
-* Microsoft Ignite 2018 - Orlando, FL - Sept 24 - 28
+  * Intro to ASP.NET Core
+  * Fritz and Friends Pair Programming LIVE
+  * Fritz and Friends Panel Discussion
+* [CodeStock](https://codestock.org) - Knoxville, TV - April 20 - 21
+* [Microsoft Build](https://build.microsoft.com) - May 7 - 9
+* Microsoft Ready / Inspire Las Vegas - July ??
+* [Microsoft Ignite 2018](https://ignite.microsoft.com) - Orlando, FL - Sept 24 - 28
