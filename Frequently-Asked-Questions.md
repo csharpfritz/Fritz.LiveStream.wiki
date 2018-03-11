@@ -8,3 +8,10 @@ Jeff typically uses [Visual Studio 2017 Enterprise edition](https://visualstudio
 
 The music comes from Carl Franklin's [Music to Code By](http://mtcb.pwop.com) and can also be found on the mobile app [Music To Flow By](http://musictoflowby.com)
 
+**What language is Jeff coding in?**
+
+Jeff typically writes code in C# with ASP.NET Core.  You will also find him regularly writing JavaScript, TypeScript, CSS, and HTML.
+
+**Why does Jeff use Powershell to work with Git?** 
+
+Powershell with the [posh-git plugin](https://github.com/dahlbyk/posh-git) gives extra insight into Git repositories.  Information on the prompt and tab-completion of git commands are just some of the cool features of posh-git.
