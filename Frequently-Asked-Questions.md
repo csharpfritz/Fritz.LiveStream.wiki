@@ -15,3 +15,7 @@ Jeff typically writes code in C# with ASP.NET Core.  You will also find him regu
 **Why does Jeff use Powershell to work with Git?** 
 
 Powershell with the [posh-git plugin](https://github.com/dahlbyk/posh-git) gives extra insight into Git repositories.  Information on the prompt and tab-completion of git commands are just some of the cool features of posh-git.
+
+**What animates in Visual Studio, with the confetti effect?**
+
+That is the [PowerMode extension for Visual Studio](https://marketplace.visualstudio.com/items?itemName=LiamMorrow.PowerMode).
