@@ -19,3 +19,7 @@ Powershell with the [posh-git plugin](https://github.com/dahlbyk/posh-git) gives
 **What animates in Visual Studio, with the confetti effect?**
 
 That is the [PowerMode extension for Visual Studio](https://marketplace.visualstudio.com/items?itemName=LiamMorrow.PowerMode).
+
+** How many hats does Jeff own? **
+
+No one knows the real answer to this question, because his wife keeps discarding a different one each month and doesn't tell him.  Just ask about his Philly.NET hat...
