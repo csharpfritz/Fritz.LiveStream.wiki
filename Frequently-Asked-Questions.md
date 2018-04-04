@@ -32,6 +32,6 @@ Jeff blogs at: www.jeffreyfritz.com
 
 Jeff has videos on Microsoft Virtual Academy - http://mva.microsoft.com
 
-**When is Build 2018**
+**When is Build 2018?**
 
 Microsoft Build is May 7-9 2018 in Seattle
