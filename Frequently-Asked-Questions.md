@@ -27,3 +27,7 @@ No one knows the real answer to this question, because his wife keeps discarding
 **Where can I find Jeff's blog?**
 
 Jeff blogs at: www.jeffreyfritz.com
+
+**Where can I find training videos from Jeff?**
+
+Jeff has videos on Microsoft Virtual Academy
