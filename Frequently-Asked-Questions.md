@@ -35,3 +35,7 @@ Jeff has videos on Microsoft Virtual Academy - http://mva.microsoft.com
 **When is Build 2018?**
 
 Microsoft Build is May 7-9 2018 in Seattle
+
+**Where can I watch the 8-hour ASP.NET Core workshop?**
+
+The workshop is at https://www.twitch.tv/videos/229614321
