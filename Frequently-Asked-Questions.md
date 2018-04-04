@@ -31,3 +31,7 @@ Jeff blogs at: www.jeffreyfritz.com
 **Where can I find training videos from Jeff?**
 
 Jeff has videos on Microsoft Virtual Academy - http://mva.microsoft.com
+
+**When is Build 2018**
+
+Microsoft Build is May 7-9 2018 in Seattle
