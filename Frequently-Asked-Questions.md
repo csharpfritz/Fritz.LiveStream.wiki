@@ -30,4 +30,4 @@ Jeff blogs at: www.jeffreyfritz.com
 
 **Where can I find training videos from Jeff?**
 
-Jeff has videos on Microsoft Virtual Academy
+Jeff has videos on Microsoft Virtual Academy - http://mva.microsoft.com
