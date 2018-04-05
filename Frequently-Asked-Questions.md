@@ -43,3 +43,7 @@ The workshop is at https://www.twitch.tv/videos/229614321
 **What is the machine you are using?**
 
 Jeff broadcasts with a Surface Pro 2 and edits code using a Lenovo Yoga 910S
+
+*When does Jeff stream?**
+
+Jeff streams regularly on Tuesday, Thursday, and Saturday at 10am ET.  Subscribe to his iCal at:  https://calendar.google.com/calendar/ical/tgok08o1apb2kbf6vf0nvob3ao%40group.calendar.google.com/public/basic.ics
