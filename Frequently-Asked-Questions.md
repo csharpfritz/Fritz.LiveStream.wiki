@@ -4,6 +4,10 @@
 
 Jeff typically uses [Visual Studio 2017 Enterprise edition](https://visualstudio.com), and sometimes uses [Visual Studio Code](https://code.visualstudio.com)
 
+** Which VS do you use?**
+
+Jeff uses the Visual Studio Enterprise Edition, in preview mode.  The preview is ALWAYS free to try:  www.visualstudio.com/vs/preview/
+
 **What music is playing?**
 
 The music comes from Carl Franklin's [Music to Code By](http://mtcb.pwop.com) and can also be found on the mobile app [Music To Flow By](http://musictoflowby.com)
