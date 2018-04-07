@@ -4,7 +4,7 @@
 
 Jeff typically uses [Visual Studio 2017 Enterprise edition](https://visualstudio.com), and sometimes uses [Visual Studio Code](https://code.visualstudio.com)
 
-** Which VS do you use?**
+**Which VS do you use?**
 
 Jeff uses the Visual Studio Enterprise Edition, in preview mode.  The preview is ALWAYS free to try:  www.visualstudio.com/vs/preview/
 
