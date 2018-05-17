@@ -64,6 +64,6 @@ Jeff streams regularly on Tuesday, Thursday, and Saturday at 10am ET.  Subscribe
 
 The C# workshop will be hosted on May 18th at 10a ET / 7a PT / 14:00 UTC / 8p IST.  More information at: https://github.com/csharpfritz/Fritz.LiveStream/tree/master/csharpWorkshop
 
-**Is this really reloading the knowledgebase?**
+**What reloads the Bot knowledgebase?**
 
-I think it is!
+Its a strange collection of WebHooks, Azure Functions, Spit, Gum, Duct Tape, and MacGyver's swiss army knife
