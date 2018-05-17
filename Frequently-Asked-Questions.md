@@ -63,3 +63,7 @@ Jeff streams regularly on Tuesday, Thursday, and Saturday at 10am ET.  Subscribe
 **When is the C# workshop?**
 
 The C# workshop will be hosted on May 18th at 10a ET / 7a PT / 14:00 UTC / 8p IST.  More information at: https://github.com/csharpfritz/Fritz.LiveStream/tree/master/csharpWorkshop
+
+**Is this really reloading the knowledgebase?**
+
+I think it is!
