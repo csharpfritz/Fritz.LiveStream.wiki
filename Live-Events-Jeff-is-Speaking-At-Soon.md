@@ -11,5 +11,5 @@ These are the upcoming events that I will be speaking at:
   * Fritz and Friends Panel Discussion
 * [CodeStock](https://codestock.org) - Knoxville, TV - April 20 - 21
 * [Microsoft Build](https://build.microsoft.com) - May 7 - 9
-* Microsoft Ready / Inspire Las Vegas - July ??
+* [DeveloperWeek Germany](https://www.developer-week.de/speakers/#/speaker/2699-jeff-fritz) - Nuremburg - June 25
 * [Microsoft Ignite 2018](https://ignite.microsoft.com) - Orlando, FL - Sept 24 - 28
