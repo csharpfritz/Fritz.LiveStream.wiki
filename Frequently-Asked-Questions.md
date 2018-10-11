@@ -68,6 +68,6 @@ That is Carnac from the Code52 project: https://github.com/Code52/carnac
 
 Its a strange collection of WebHooks, Azure Functions, Spit, Gum, Duct Tape, and MacGyver's swiss army knife
 
-**What are you testing?**
+**What are you testing, right now?**
 
-Rich and Jeff are verifying the Azure pull and update works properly
+Rich and Jeff are verifying the Azure delete, and patch works properly
