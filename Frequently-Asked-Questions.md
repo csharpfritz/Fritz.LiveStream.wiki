@@ -2,7 +2,7 @@
 
 **What language is Jeff speaking?**
 
-Jeff speaks English, with a Mid-Alantic / Philadelphia accent.
+Jeff speaks English, with a Mid-Atlantic / Philadelphia accent.
 
 **What editor does Jeff use?**
 
@@ -24,10 +24,6 @@ Jeff typically writes code in C# with ASP.NET Core.  You will also find him regu
 
 Powershell with the [posh-git plugin](https://github.com/dahlbyk/posh-git) gives extra insight into Git repositories.  Information on the prompt and tab-completion of git commands are just some of the cool features of posh-git.
 
-**What animates in Visual Studio, with the confetti effect?**
-
-That is the [PowerMode extension for Visual Studio](https://marketplace.visualstudio.com/items?itemName=LiamMorrow.PowerMode).
-
 **How many hats does Jeff own?**
 
 No one knows the real answer to this question, because his wife keeps discarding a different one each month and doesn't tell him.  Just ask about his Philly.NET hat...
@@ -42,27 +38,27 @@ Jeff has videos on Microsoft Virtual Academy - http://mva.microsoft.com
 
 **Where can I catch Fritz videos?**
 
-All of Jeff's live stream videos are archived on YouTube at:  youtube.jeffreyfritz.com
-
-**When is Build 2018?**
-
-Microsoft Build is May 7-9 2018 in Seattle
+All of Jeff's live stream videos are archived on YouTube at:  youtube.com/csharpfritz
 
 **Where can I watch the 8-hour ASP.NET Core workshop?**
 
-The workshop is at https://www.twitch.tv/videos/229614321
+The workshop is at https://www.youtube.com/watch?v=--lYHxrsLsc
 
 **What is the machine you are using?**
 
-Jeff broadcasts with a Surface Pro 2 and edits code using a Lenovo Yoga 910S
+Jeff broadcasts with a Dell Precision Tower 3620 that has a Geforce GTX 1060 video card
 
 **When does Jeff stream?**
 
-Jeff streams regularly on Tuesday, Thursday, and Saturday at 10am ET.  Subscribe to his iCal at:  https://calendar.google.com/calendar/ical/tgok08o1apb2kbf6vf0nvob3ao%40group.calendar.google.com/public/basic.ics
+Jeff streams regularly on Tuesday, Thursday, Friday, and Saturday at 10am ET.  Subscribe to his iCal at:  https://calendar.google.com/calendar/ical/tgok08o1apb2kbf6vf0nvob3ao%40group.calendar.google.com/public/basic.ics
 
-**When is the C# workshop?**
+**Where can I watch the C# workshop?**
 
-The C# workshop will be hosted on May 18th at 10a ET / 7a PT / 14:00 UTC / 8p IST.  More information at: https://github.com/csharpfritz/Fritz.LiveStream/tree/master/csharpWorkshop
+The C# workshop is available as a playlist on YouTube at: https://www.youtube.com/watch?v=9ZmZuUSqQUM&list=PLVMqA0_8O85zIiU-T5h6rn8ortqEUNCeK
+
+**Where can I watch the Architecture workshop?**
+
+The architecture workshop is available as a playlist on YouTube at: https://www.youtube.com/watch?v=k8cZUW4MS3I&list=PLVMqA0_8O85x-aurj1KphxUeWTeTlYkGM
 
 **What reloads the Bot knowledgebase?**
 
