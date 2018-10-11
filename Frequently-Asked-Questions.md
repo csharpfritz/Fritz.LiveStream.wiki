@@ -60,6 +60,10 @@ The C# workshop is available as a playlist on YouTube at: https://www.youtube.co
 
 The architecture workshop is available as a playlist on YouTube at: https://www.youtube.com/watch?v=k8cZUW4MS3I&list=PLVMqA0_8O85x-aurj1KphxUeWTeTlYkGM
 
+**What tool displays your keystrokes?**
+
+That is Carnac from the Code52 project: https://github.com/Code52/carnac
+
 **What reloads the Bot knowledgebase?**
 
 Its a strange collection of WebHooks, Azure Functions, Spit, Gum, Duct Tape, and MacGyver's swiss army knife
