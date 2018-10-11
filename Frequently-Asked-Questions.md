@@ -67,3 +67,7 @@ That is Carnac from the Code52 project: https://github.com/Code52/carnac
 **What reloads the Bot knowledgebase?**
 
 Its a strange collection of WebHooks, Azure Functions, Spit, Gum, Duct Tape, and MacGyver's swiss army knife
+
+**What are you testing?**
+
+Rich and Jeff are verifying the Azure pull and update works properly
