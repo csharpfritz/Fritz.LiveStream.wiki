@@ -74,11 +74,13 @@ I use the following extensions:
 * Discord Presence
 * EditorConfig for VS Code
 * Git Blame
+* Git History
 * GitHub Pull Requests
 * GitLens
 * Ionide-fsharp
 * JS Parameter Annotation
 * Paste JSON as Code
+* Settings Sync
 * Team Chat: for Slack, Discord, and Live Share
 * Visual Studio Intellicode
 * VS Live Share
