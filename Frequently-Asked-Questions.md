@@ -68,6 +68,20 @@ That is Carnac from the Code52 project: https://github.com/Code52/carnac
 
 Its a strange collection of WebHooks, Azure Functions, Spit, Gum, Duct Tape, and MacGyver's swiss army knife
 
-**What are you testing, right now?**
-
-Rich and Jeff are verifying the Azure delete, and patch works properly
+**What extensions do you use in Visual Studio Code?**
+I use the following extensions: 
+* C#
+* Discord Presence
+* EditorConfig for VS Code
+* Git Blame
+* GitHub Pull Requests
+* GitLens
+* Ionide-fsharp
+* JS Parameter Annotation
+* Paste JSON as Code
+* Team Chat: for Slack, Discord, and Live Share
+* Visual Studio Intellicode
+* VS Live Share
+* VS Live Share Audio
+* VS Live Share Extension Pack
+* Whitespace
