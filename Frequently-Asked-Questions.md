@@ -72,6 +72,14 @@ Its a strange collection of WebHooks, Azure Functions, Spit, Gum, Duct Tape, and
 
 Madrinas is a sponsor of the Fritz and Friends channel.  They make organic, free trade coffee that you can get from https://madrinascoffee.com.  Use the coupon code 'FRITZ' for 20% off your order.
 
+**Who are the Live Coders?**
+
+The Live Coders is a Twitch stream team that Jeff founded and comprised of folks that write code and answer questions about technology.  You can learn more about them at https://livecoders.dev
+
+**When is the Live Coders Conference?**
+
+The first Live Coders Conference is April 9, 2020 starting at 9a ET / 6a PT / 1300 UTC.  You can learn more at https://conf.livecoders.dev
+
 **What extensions do you use in Visual Studio Code?**
 I use the following extensions: 
 * C#
