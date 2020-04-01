@@ -34,7 +34,7 @@ Jeff blogs at: www.jeffreyfritz.com
 
 **Where can I find training videos from Jeff?**
 
-Jeff has videos on Microsoft Virtual Academy - http://mva.microsoft.com
+Jeff has videos on WintellectNow - http://wintellectnow.com
 
 **Where can I catch Fritz videos?**
 
@@ -50,7 +50,7 @@ Jeff broadcasts with a Dell Precision Tower 3620 that has a Geforce GTX 1060 vid
 
 **When does Jeff stream?**
 
-Jeff streams regularly on Tuesday, Thursday, Friday, and Saturday at 10am ET.  Subscribe to his iCal at:  https://calendar.google.com/calendar/ical/tgok08o1apb2kbf6vf0nvob3ao%40group.calendar.google.com/public/basic.ics
+Jeff streams regularly on Tuesday, Wednesday, Thursday, Friday, and Sunday at 10am ET.  
 
 **Where can I watch the C# workshop?**
 
