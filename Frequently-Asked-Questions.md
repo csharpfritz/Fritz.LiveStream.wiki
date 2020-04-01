@@ -68,6 +68,10 @@ That is Carnac from the Code52 project: https://github.com/Code52/carnac
 
 Its a strange collection of WebHooks, Azure Functions, Spit, Gum, Duct Tape, and MacGyver's swiss army knife
 
+**What is Madrinas Coffee?**
+
+Madrinas is a sponsor of the Fritz and Friends channel.  They make organic, free trade coffee that you can get from https://madrinascoffee.com.  Use the coupon code 'FRITZ' for 20% off your order.
+
 **What extensions do you use in Visual Studio Code?**
 I use the following extensions: 
 * C#
