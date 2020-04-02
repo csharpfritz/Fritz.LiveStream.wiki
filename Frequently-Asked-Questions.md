@@ -32,6 +32,10 @@ No one knows the real answer to this question, because his wife keeps discarding
 
 Jeff blogs at: www.jeffreyfritz.com
 
+**Where is Jeff's GitHub?**
+
+You can find the source code shared on stream at https://github.com/csharpfritz
+
 **Where can I find training videos from Jeff?**
 
 Jeff has videos on WintellectNow - http://wintellectnow.com
