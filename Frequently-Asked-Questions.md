@@ -14,7 +14,7 @@ Jeff uses the Visual Studio Enterprise Edition, in preview mode.  The preview is
 
 **What music is playing?**
 
-The music comes from Carl Franklin's [Music to Code By](http://mtcb.pwop.com) and can also be found on the mobile app [Music To Flow By](http://musictoflowby.com)
+The music comes from Carl Franklin's Music to Code By at http://mtcb.pwop.com and can also be found on the mobile app Music To Flow By that you can get at http://musictoflowby.com
 
 **What language is Jeff coding in?**
 
@@ -22,7 +22,7 @@ Jeff typically writes code in C# with ASP.NET Core.  You will also find him regu
 
 **Why does Jeff use Powershell to work with Git?** 
 
-Powershell with the [posh-git plugin](https://github.com/dahlbyk/posh-git) gives extra insight into Git repositories.  Information on the prompt and tab-completion of git commands are just some of the cool features of posh-git.
+Powershell with the posh-git plugin from https://github.com/dahlbyk/posh-git gives extra insight into Git repositories.  Information on the prompt and tab-completion of git commands are just some of the cool features of posh-git.
 
 **How many hats does Jeff own?**
 
