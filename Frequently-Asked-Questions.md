@@ -1,6 +1,7 @@
 ## This collection of questions is used by the moderator bot to answer questions on stream
 
 **What language is Jeff speaking?**
+
 **What accent is that?**
 
 Jeff speaks English, with a Mid-Atlantic / Philadelphia accent. 
