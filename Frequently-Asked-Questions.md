@@ -2,8 +2,6 @@
 
 **What language is Jeff speaking?**
 
-**What accent is that?**
-
 Jeff speaks English, with a Mid-Atlantic / Philadelphia accent. 
 
 **What editor does Jeff use?**
