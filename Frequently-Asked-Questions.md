@@ -4,6 +4,10 @@
 
 Jeff speaks English, with a Mid-Atlantic / Philadelphia accent. 
 
+**What accent is that?**
+
+Jeff speaks English, with a Mid-Atlantic / Philadelphia accent. 
+
 **What editor does Jeff use?**
 
 Jeff typically uses Visual Studio 2019 Enterprise edition available at https://visualstudio.com, and sometimes uses Visual Studio Code from https://code.visualstudio.com
