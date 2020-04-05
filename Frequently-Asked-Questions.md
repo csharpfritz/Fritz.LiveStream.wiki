@@ -84,6 +84,10 @@ The Live Coders is a Twitch stream team that Jeff founded and comprised of folks
 
 The first Live Coders Conference is April 9, 2020 starting at 9a ET / 6a PT / 1300 UTC.  You can learn more at https://conf.livecoders.dev
 
+**What keyboard are you using?**
+
+Jeff uses a Vortex Race 3 with Cherry MX Blue switches, details on his blog at: https://jeffreyfritz.com/2018/07/mechanical-keyboards-i-just-got-one-and-why-you-need-one-too/
+
 **What extensions do you use in Visual Studio Code?**
 I use the following extensions: 
 * C#
